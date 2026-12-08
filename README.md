@@ -28,3 +28,6 @@ Dialoge sind vorgegeben; die Fehleranalyse erkennt nur ausgewählte reguläre Au
 
 ## Version 3
 Direkter App-Einstieg über index.html, Smartphone-Rahmen am Desktop, Lernweg mit dynamischen Trainingsschritten, Stadtgrafik und neue Farbpalette. Die bisherige Landingpage ist als about.html enthalten. App.html bleibt als alternativer Einstieg erhalten.
+
+### Version 5
+Warme Akzente, illustrierter Einstieg, zweisprachige motivierende Rückmeldungen und nummerierter Lernweg. Die bestehenden regelbasierten Demo-Funktionen bleiben erhalten.
