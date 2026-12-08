@@ -31,3 +31,7 @@ Direkter App-Einstieg über index.html, Smartphone-Rahmen am Desktop, Lernweg mi
 
 ### Version 5
 Warme Akzente, illustrierter Einstieg, zweisprachige motivierende Rückmeldungen und nummerierter Lernweg. Die bestehenden regelbasierten Demo-Funktionen bleiben erhalten.
+
+
+## Version 6
+Modernisierte Oberfläche mit Altrosa, Terrakotta, Sand und Petrol. Lernabläufe und lokale Speicherung wie in V5.
