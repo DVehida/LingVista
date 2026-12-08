@@ -24,3 +24,7 @@ Berufstätige Fremdsprachenlernende benötigen praxisnahe Gelegenheiten, sprachl
 
 ## Grenzen
 Dialoge sind vorgegeben; die Fehleranalyse erkennt nur ausgewählte reguläre Ausdrücke. Keine generative KI, keine validierte GER-Einstufung, keine automatische Aussprache-/Prosodieanalyse. A1–C2 sind auswählbar, aber Inhalte nicht vollständig nach Niveau differenziert. Dauerangaben sind Richtwerte. Avatar ist eine Illustration. Browser-Sprachausgabe und optionales Diktat sind abhängig von Browser, Berechtigungen und Diensten; Diktat kann einen externen Dienst nutzen. Profil und Fortschritt werden lokal gespeichert, kein echtes Nutzerkonto. Keine vertraulichen Daten eingeben. KI wurde zur Konzeption und Programmierung eingesetzt.
+
+
+## Version 3
+Direkter App-Einstieg über index.html, Smartphone-Rahmen am Desktop, Lernweg mit dynamischen Trainingsschritten, Stadtgrafik und neue Farbpalette. Die bisherige Landingpage ist als about.html enthalten. App.html bleibt als alternativer Einstieg erhalten.
