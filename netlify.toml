@@ -1,0 +1,6 @@
+[build]
+  command = "node scripts/prepare-site.mjs"
+  publish = "dist"
+
+[functions]
+  directory = "netlify/functions"
